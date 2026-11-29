@@ -1,0 +1,11 @@
+customer_id,segment,region
+C0005,Small Business,North
+C0010,Corporate,East
+C0012,Corporate,South
+C0018,Small Business,South
+C0024,Consumer,South
+C0030,Consumer,South
+C0039,Consumer,West
+C0040,Small Business,South
+C0041,Corporate,East
+C0043,Consumer,West

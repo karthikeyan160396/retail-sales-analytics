@@ -1,0 +1,26 @@
+product_id,product_name,category,list_price,unit_cost
+P001,Laptop,Electronics,52000,42640.0
+P002,Smartphone,Electronics,24000,20400.0
+P003,Headphones,Electronics,3500,2275.0
+P004,Smartwatch,Electronics,9000,6480.0
+P005,Tablet,Electronics,21000,16800.0
+P006,Office Chair,Furniture,7500,5250.0
+P007,Desk,Furniture,12000,8760.0
+P008,Bookshelf,Furniture,6500,4355.0
+P009,Sofa,Furniture,32000,24000.0
+P010,Lamp,Furniture,1800,1080.0
+P011,Jacket,Clothing,3200,1760.0
+P012,Jeans,Clothing,2200,1276.0
+P013,T-Shirt,Clothing,800,400.0
+P014,Sneakers,Clothing,3800,2356.0
+P015,Kurta,Clothing,1500,810.0
+P016,Rice 25kg,Grocery,1800,1584.0
+P017,Cooking Oil 5L,Grocery,900,810.0
+P018,Tea Pack,Grocery,350,280.0
+P019,Snacks Box,Grocery,600,450.0
+P020,Coffee 1kg,Grocery,750,585.0
+P021,Cricket Bat,Sports,4200,2856.0
+P022,Yoga Mat,Sports,1200,720.0
+P023,Dumbbell Set,Sports,5500,3850.0
+P024,Football,Sports,1400,910.0
+P025,Badminton Racket,Sports,2600,1742.0

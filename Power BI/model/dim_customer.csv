@@ -1,0 +1,501 @@
+customer_id,customer_name,segment,region,city
+C0001,Customer 1,Consumer,West,Pune
+C0002,Customer 2,Consumer,West,Surat
+C0003,Customer 3,Corporate,East,Patna
+C0004,Customer 4,Consumer,South,Hyderabad
+C0005,Customer 5,Small Business,North,Chandigarh
+C0006,Customer 6,Consumer,West,Ahmedabad
+C0007,Customer 7,Corporate,South,Hyderabad
+C0008,Customer 8,Corporate,West,Mumbai
+C0009,Customer 9,Consumer,West,Mumbai
+C0010,Customer 10,Corporate,East,Guwahati
+C0011,Customer 11,Consumer,South,Coimbatore
+C0012,Customer 12,Corporate,South,Chennai
+C0013,Customer 13,Small Business,West,Pune
+C0014,Customer 14,Consumer,North,Jaipur
+C0015,Customer 15,Consumer,South,Bengaluru
+C0016,Customer 16,Corporate,South,Coimbatore
+C0017,Customer 17,Small Business,North,Lucknow
+C0018,Customer 18,Small Business,South,Bengaluru
+C0019,Customer 19,Consumer,West,Surat
+C0020,Customer 20,Consumer,West,Pune
+C0021,Customer 21,Consumer,South,Hyderabad
+C0022,Customer 22,Corporate,West,Surat
+C0023,Customer 23,Consumer,West,Ahmedabad
+C0024,Customer 24,Consumer,South,Bengaluru
+C0025,Customer 25,Consumer,West,Surat
+C0026,Customer 26,Corporate,West,Ahmedabad
+C0027,Customer 27,Corporate,West,Surat
+C0028,Customer 28,Consumer,South,Coimbatore
+C0029,Customer 29,Consumer,South,Hyderabad
+C0030,Customer 30,Consumer,South,Hyderabad
+C0031,Customer 31,Consumer,South,Coimbatore
+C0032,Customer 32,Corporate,West,Ahmedabad
+C0033,Customer 33,Consumer,West,Pune
+C0034,Customer 34,Consumer,South,Hyderabad
+C0035,Customer 35,Corporate,South,Bengaluru
+C0036,Customer 36,Consumer,South,Coimbatore
+C0037,Customer 37,Corporate,South,Coimbatore
+C0038,Customer 38,Consumer,North,Jaipur
+C0039,Customer 39,Consumer,West,Surat
+C0040,Customer 40,Small Business,South,Chennai
+C0041,Customer 41,Corporate,East,Bhubaneswar
+C0042,Customer 42,Corporate,East,Bhubaneswar
+C0043,Customer 43,Consumer,West,Ahmedabad
+C0044,Customer 44,Small Business,South,Coimbatore
+C0045,Customer 45,Consumer,North,Lucknow
+C0046,Customer 46,Consumer,West,Pune
+C0047,Customer 47,Corporate,East,Bhubaneswar
+C0048,Customer 48,Corporate,North,Lucknow
+C0049,Customer 49,Corporate,West,Ahmedabad
+C0050,Customer 50,Consumer,North,Delhi
+C0051,Customer 51,Consumer,North,Lucknow
+C0052,Customer 52,Corporate,South,Chennai
+C0053,Customer 53,Small Business,South,Hyderabad
+C0054,Customer 54,Corporate,South,Bengaluru
+C0055,Customer 55,Small Business,South,Coimbatore
+C0056,Customer 56,Consumer,West,Pune
+C0057,Customer 57,Consumer,North,Jaipur
+C0058,Customer 58,Consumer,West,Surat
+C0059,Customer 59,Consumer,South,Bengaluru
+C0060,Customer 60,Consumer,North,Lucknow
+C0061,Customer 61,Small Business,West,Ahmedabad
+C0062,Customer 62,Consumer,West,Mumbai
+C0063,Customer 63,Consumer,West,Mumbai
+C0064,Customer 64,Corporate,West,Ahmedabad
+C0065,Customer 65,Small Business,South,Hyderabad
+C0066,Customer 66,Corporate,South,Chennai
+C0067,Customer 67,Small Business,North,Jaipur
+C0068,Customer 68,Small Business,South,Hyderabad
+C0069,Customer 69,Consumer,South,Hyderabad
+C0070,Customer 70,Consumer,East,Bhubaneswar
+C0071,Customer 71,Consumer,South,Hyderabad
+C0072,Customer 72,Corporate,East,Guwahati
+C0073,Customer 73,Small Business,East,Kolkata
+C0074,Customer 74,Corporate,South,Bengaluru
+C0075,Customer 75,Consumer,West,Surat
+C0076,Customer 76,Consumer,West,Mumbai
+C0077,Customer 77,Consumer,East,Kolkata
+C0078,Customer 78,Consumer,West,Mumbai
+C0079,Customer 79,Corporate,South,Bengaluru
+C0080,Customer 80,Consumer,South,Hyderabad
+C0081,Customer 81,Small Business,West,Pune
+C0082,Customer 82,Consumer,South,Bengaluru
+C0083,Customer 83,Consumer,South,Chennai
+C0084,Customer 84,Consumer,South,Bengaluru
+C0085,Customer 85,Corporate,West,Pune
+C0086,Customer 86,Corporate,West,Mumbai
+C0087,Customer 87,Consumer,West,Pune
+C0088,Customer 88,Consumer,East,Kolkata
+C0089,Customer 89,Consumer,South,Bengaluru
+C0090,Customer 90,Consumer,East,Patna
+C0091,Customer 91,Consumer,East,Patna
+C0092,Customer 92,Consumer,West,Ahmedabad
+C0093,Customer 93,Consumer,South,Chennai
+C0094,Customer 94,Small Business,West,Surat
+C0095,Customer 95,Consumer,West,Ahmedabad
+C0096,Customer 96,Consumer,South,Hyderabad
+C0097,Customer 97,Corporate,West,Pune
+C0098,Customer 98,Corporate,North,Delhi
+C0099,Customer 99,Corporate,East,Bhubaneswar
+C0100,Customer 100,Consumer,North,Jaipur
+C0101,Customer 101,Small Business,West,Pune
+C0102,Customer 102,Consumer,South,Coimbatore
+C0103,Customer 103,Small Business,West,Surat
+C0104,Customer 104,Corporate,South,Chennai
+C0105,Customer 105,Small Business,South,Coimbatore
+C0106,Customer 106,Small Business,South,Coimbatore
+C0107,Customer 107,Consumer,South,Bengaluru
+C0108,Customer 108,Consumer,South,Chennai
+C0109,Customer 109,Consumer,South,Hyderabad
+C0110,Customer 110,Corporate,West,Mumbai
+C0111,Customer 111,Consumer,North,Chandigarh
+C0112,Customer 112,Small Business,East,Patna
+C0113,Customer 113,Consumer,South,Hyderabad
+C0114,Customer 114,Corporate,South,Chennai
+C0115,Customer 115,Consumer,North,Delhi
+C0116,Customer 116,Consumer,North,Jaipur
+C0117,Customer 117,Consumer,West,Pune
+C0118,Customer 118,Small Business,South,Hyderabad
+C0119,Customer 119,Small Business,East,Bhubaneswar
+C0120,Customer 120,Corporate,West,Surat
+C0121,Customer 121,Consumer,West,Surat
+C0122,Customer 122,Small Business,North,Lucknow
+C0123,Customer 123,Consumer,North,Lucknow
+C0124,Customer 124,Consumer,South,Bengaluru
+C0125,Customer 125,Consumer,North,Lucknow
+C0126,Customer 126,Consumer,North,Delhi
+C0127,Customer 127,Consumer,South,Chennai
+C0128,Customer 128,Small Business,South,Bengaluru
+C0129,Customer 129,Consumer,East,Guwahati
+C0130,Customer 130,Small Business,North,Jaipur
+C0131,Customer 131,Small Business,West,Ahmedabad
+C0132,Customer 132,Consumer,West,Ahmedabad
+C0133,Customer 133,Consumer,West,Ahmedabad
+C0134,Customer 134,Consumer,East,Patna
+C0135,Customer 135,Consumer,West,Ahmedabad
+C0136,Customer 136,Small Business,South,Bengaluru
+C0137,Customer 137,Small Business,South,Chennai
+C0138,Customer 138,Corporate,West,Surat
+C0139,Customer 139,Small Business,West,Mumbai
+C0140,Customer 140,Consumer,West,Pune
+C0141,Customer 141,Consumer,West,Mumbai
+C0142,Customer 142,Consumer,West,Ahmedabad
+C0143,Customer 143,Corporate,North,Chandigarh
+C0144,Customer 144,Corporate,North,Chandigarh
+C0145,Customer 145,Consumer,East,Guwahati
+C0146,Customer 146,Corporate,South,Chennai
+C0147,Customer 147,Corporate,North,Delhi
+C0148,Customer 148,Small Business,South,Bengaluru
+C0149,Customer 149,Consumer,West,Surat
+C0150,Customer 150,Consumer,South,Coimbatore
+C0151,Customer 151,Small Business,South,Bengaluru
+C0152,Customer 152,Corporate,North,Jaipur
+C0153,Customer 153,Small Business,West,Pune
+C0154,Customer 154,Consumer,North,Chandigarh
+C0155,Customer 155,Corporate,East,Guwahati
+C0156,Customer 156,Small Business,South,Hyderabad
+C0157,Customer 157,Consumer,West,Pune
+C0158,Customer 158,Consumer,West,Ahmedabad
+C0159,Customer 159,Small Business,North,Jaipur
+C0160,Customer 160,Consumer,North,Jaipur
+C0161,Customer 161,Small Business,South,Bengaluru
+C0162,Customer 162,Small Business,South,Hyderabad
+C0163,Customer 163,Consumer,East,Guwahati
+C0164,Customer 164,Small Business,South,Hyderabad
+C0165,Customer 165,Corporate,West,Ahmedabad
+C0166,Customer 166,Consumer,East,Kolkata
+C0167,Customer 167,Consumer,South,Hyderabad
+C0168,Customer 168,Small Business,South,Hyderabad
+C0169,Customer 169,Consumer,West,Mumbai
+C0170,Customer 170,Corporate,South,Chennai
+C0171,Customer 171,Consumer,West,Pune
+C0172,Customer 172,Small Business,South,Hyderabad
+C0173,Customer 173,Corporate,East,Guwahati
+C0174,Customer 174,Consumer,West,Ahmedabad
+C0175,Customer 175,Consumer,South,Bengaluru
+C0176,Customer 176,Corporate,West,Ahmedabad
+C0177,Customer 177,Consumer,East,Guwahati
+C0178,Customer 178,Consumer,South,Bengaluru
+C0179,Customer 179,Small Business,West,Ahmedabad
+C0180,Customer 180,Corporate,South,Bengaluru
+C0181,Customer 181,Small Business,South,Coimbatore
+C0182,Customer 182,Consumer,South,Bengaluru
+C0183,Customer 183,Small Business,South,Bengaluru
+C0184,Customer 184,Corporate,West,Pune
+C0185,Customer 185,Consumer,West,Mumbai
+C0186,Customer 186,Corporate,South,Hyderabad
+C0187,Customer 187,Corporate,West,Pune
+C0188,Customer 188,Consumer,South,Hyderabad
+C0189,Customer 189,Consumer,North,Delhi
+C0190,Customer 190,Consumer,South,Chennai
+C0191,Customer 191,Consumer,South,Hyderabad
+C0192,Customer 192,Consumer,West,Ahmedabad
+C0193,Customer 193,Consumer,North,Chandigarh
+C0194,Customer 194,Consumer,South,Bengaluru
+C0195,Customer 195,Consumer,North,Delhi
+C0196,Customer 196,Corporate,West,Mumbai
+C0197,Customer 197,Corporate,West,Ahmedabad
+C0198,Customer 198,Corporate,South,Bengaluru
+C0199,Customer 199,Consumer,North,Lucknow
+C0200,Customer 200,Consumer,North,Lucknow
+C0201,Customer 201,Small Business,West,Mumbai
+C0202,Customer 202,Consumer,North,Chandigarh
+C0203,Customer 203,Consumer,West,Ahmedabad
+C0204,Customer 204,Consumer,North,Chandigarh
+C0205,Customer 205,Small Business,South,Hyderabad
+C0206,Customer 206,Consumer,South,Chennai
+C0207,Customer 207,Consumer,South,Chennai
+C0208,Customer 208,Small Business,South,Bengaluru
+C0209,Customer 209,Consumer,East,Patna
+C0210,Customer 210,Consumer,West,Mumbai
+C0211,Customer 211,Small Business,North,Delhi
+C0212,Customer 212,Consumer,West,Surat
+C0213,Customer 213,Corporate,West,Surat
+C0214,Customer 214,Consumer,West,Pune
+C0215,Customer 215,Consumer,South,Coimbatore
+C0216,Customer 216,Small Business,South,Chennai
+C0217,Customer 217,Corporate,East,Kolkata
+C0218,Customer 218,Consumer,East,Guwahati
+C0219,Customer 219,Consumer,North,Jaipur
+C0220,Customer 220,Consumer,West,Mumbai
+C0221,Customer 221,Consumer,North,Jaipur
+C0222,Customer 222,Consumer,East,Kolkata
+C0223,Customer 223,Consumer,South,Chennai
+C0224,Customer 224,Consumer,West,Pune
+C0225,Customer 225,Consumer,South,Hyderabad
+C0226,Customer 226,Corporate,West,Surat
+C0227,Customer 227,Corporate,West,Ahmedabad
+C0228,Customer 228,Consumer,North,Delhi
+C0229,Customer 229,Small Business,South,Coimbatore
+C0230,Customer 230,Small Business,West,Pune
+C0231,Customer 231,Small Business,North,Jaipur
+C0232,Customer 232,Consumer,East,Patna
+C0233,Customer 233,Consumer,North,Lucknow
+C0234,Customer 234,Small Business,North,Delhi
+C0235,Customer 235,Consumer,West,Mumbai
+C0236,Customer 236,Consumer,South,Coimbatore
+C0237,Customer 237,Consumer,East,Bhubaneswar
+C0238,Customer 238,Consumer,West,Pune
+C0239,Customer 239,Corporate,South,Bengaluru
+C0240,Customer 240,Corporate,East,Patna
+C0241,Customer 241,Corporate,North,Lucknow
+C0242,Customer 242,Small Business,West,Surat
+C0243,Customer 243,Small Business,West,Mumbai
+C0244,Customer 244,Consumer,West,Mumbai
+C0245,Customer 245,Corporate,West,Pune
+C0246,Customer 246,Consumer,East,Guwahati
+C0247,Customer 247,Corporate,West,Ahmedabad
+C0248,Customer 248,Consumer,South,Coimbatore
+C0249,Customer 249,Consumer,West,Surat
+C0250,Customer 250,Small Business,North,Chandigarh
+C0251,Customer 251,Corporate,North,Lucknow
+C0252,Customer 252,Small Business,West,Mumbai
+C0253,Customer 253,Small Business,East,Kolkata
+C0254,Customer 254,Consumer,North,Delhi
+C0255,Customer 255,Corporate,South,Hyderabad
+C0256,Customer 256,Small Business,West,Ahmedabad
+C0257,Customer 257,Small Business,West,Pune
+C0258,Customer 258,Corporate,South,Chennai
+C0259,Customer 259,Consumer,East,Guwahati
+C0260,Customer 260,Consumer,West,Ahmedabad
+C0261,Customer 261,Small Business,North,Lucknow
+C0262,Customer 262,Small Business,South,Bengaluru
+C0263,Customer 263,Small Business,South,Hyderabad
+C0264,Customer 264,Consumer,West,Pune
+C0265,Customer 265,Small Business,South,Hyderabad
+C0266,Customer 266,Consumer,South,Chennai
+C0267,Customer 267,Small Business,West,Ahmedabad
+C0268,Customer 268,Consumer,South,Hyderabad
+C0269,Customer 269,Corporate,South,Chennai
+C0270,Customer 270,Corporate,West,Surat
+C0271,Customer 271,Small Business,North,Delhi
+C0272,Customer 272,Consumer,South,Coimbatore
+C0273,Customer 273,Consumer,South,Bengaluru
+C0274,Customer 274,Corporate,North,Delhi
+C0275,Customer 275,Consumer,South,Hyderabad
+C0276,Customer 276,Consumer,West,Surat
+C0277,Customer 277,Small Business,South,Coimbatore
+C0278,Customer 278,Small Business,South,Chennai
+C0279,Customer 279,Corporate,North,Delhi
+C0280,Customer 280,Consumer,West,Ahmedabad
+C0281,Customer 281,Consumer,South,Chennai
+C0282,Customer 282,Consumer,East,Kolkata
+C0283,Customer 283,Corporate,West,Ahmedabad
+C0284,Customer 284,Consumer,North,Chandigarh
+C0285,Customer 285,Corporate,East,Bhubaneswar
+C0286,Customer 286,Corporate,East,Guwahati
+C0287,Customer 287,Corporate,South,Coimbatore
+C0288,Customer 288,Small Business,West,Mumbai
+C0289,Customer 289,Consumer,North,Delhi
+C0290,Customer 290,Consumer,East,Kolkata
+C0291,Customer 291,Consumer,South,Bengaluru
+C0292,Customer 292,Consumer,North,Delhi
+C0293,Customer 293,Consumer,South,Hyderabad
+C0294,Customer 294,Consumer,North,Delhi
+C0295,Customer 295,Consumer,West,Surat
+C0296,Customer 296,Consumer,North,Jaipur
+C0297,Customer 297,Consumer,South,Coimbatore
+C0298,Customer 298,Consumer,South,Hyderabad
+C0299,Customer 299,Consumer,North,Jaipur
+C0300,Customer 300,Small Business,West,Pune
+C0301,Customer 301,Consumer,South,Bengaluru
+C0302,Customer 302,Corporate,North,Delhi
+C0303,Customer 303,Consumer,South,Chennai
+C0304,Customer 304,Consumer,South,Hyderabad
+C0305,Customer 305,Consumer,West,Ahmedabad
+C0306,Customer 306,Small Business,South,Chennai
+C0307,Customer 307,Consumer,South,Hyderabad
+C0308,Customer 308,Corporate,South,Chennai
+C0309,Customer 309,Corporate,South,Chennai
+C0310,Customer 310,Consumer,West,Ahmedabad
+C0311,Customer 311,Corporate,East,Bhubaneswar
+C0312,Customer 312,Small Business,West,Mumbai
+C0313,Customer 313,Small Business,South,Bengaluru
+C0314,Customer 314,Small Business,West,Pune
+C0315,Customer 315,Small Business,North,Delhi
+C0316,Customer 316,Corporate,West,Pune
+C0317,Customer 317,Consumer,South,Bengaluru
+C0318,Customer 318,Consumer,South,Coimbatore
+C0319,Customer 319,Consumer,South,Bengaluru
+C0320,Customer 320,Corporate,West,Mumbai
+C0321,Customer 321,Consumer,West,Mumbai
+C0322,Customer 322,Consumer,West,Surat
+C0323,Customer 323,Corporate,South,Chennai
+C0324,Customer 324,Small Business,North,Delhi
+C0325,Customer 325,Consumer,South,Bengaluru
+C0326,Customer 326,Consumer,West,Surat
+C0327,Customer 327,Small Business,East,Bhubaneswar
+C0328,Customer 328,Consumer,West,Ahmedabad
+C0329,Customer 329,Corporate,South,Chennai
+C0330,Customer 330,Small Business,West,Pune
+C0331,Customer 331,Corporate,South,Chennai
+C0332,Customer 332,Consumer,East,Kolkata
+C0333,Customer 333,Corporate,West,Ahmedabad
+C0334,Customer 334,Corporate,West,Pune
+C0335,Customer 335,Corporate,West,Ahmedabad
+C0336,Customer 336,Consumer,North,Chandigarh
+C0337,Customer 337,Corporate,South,Coimbatore
+C0338,Customer 338,Consumer,North,Lucknow
+C0339,Customer 339,Consumer,East,Kolkata
+C0340,Customer 340,Small Business,South,Bengaluru
+C0341,Customer 341,Consumer,South,Hyderabad
+C0342,Customer 342,Consumer,East,Guwahati
+C0343,Customer 343,Corporate,North,Lucknow
+C0344,Customer 344,Consumer,North,Chandigarh
+C0345,Customer 345,Corporate,West,Ahmedabad
+C0346,Customer 346,Consumer,West,Surat
+C0347,Customer 347,Small Business,East,Guwahati
+C0348,Customer 348,Consumer,South,Hyderabad
+C0349,Customer 349,Consumer,West,Mumbai
+C0350,Customer 350,Corporate,North,Chandigarh
+C0351,Customer 351,Consumer,East,Patna
+C0352,Customer 352,Corporate,West,Pune
+C0353,Customer 353,Corporate,North,Lucknow
+C0354,Customer 354,Consumer,North,Chandigarh
+C0355,Customer 355,Consumer,North,Chandigarh
+C0356,Customer 356,Corporate,South,Chennai
+C0357,Customer 357,Small Business,South,Bengaluru
+C0358,Customer 358,Corporate,South,Chennai
+C0359,Customer 359,Consumer,East,Bhubaneswar
+C0360,Customer 360,Consumer,South,Chennai
+C0361,Customer 361,Consumer,North,Delhi
+C0362,Customer 362,Small Business,North,Delhi
+C0363,Customer 363,Consumer,West,Surat
+C0364,Customer 364,Consumer,South,Chennai
+C0365,Customer 365,Small Business,West,Surat
+C0366,Customer 366,Small Business,East,Guwahati
+C0367,Customer 367,Consumer,East,Bhubaneswar
+C0368,Customer 368,Corporate,South,Chennai
+C0369,Customer 369,Small Business,South,Bengaluru
+C0370,Customer 370,Consumer,North,Lucknow
+C0371,Customer 371,Consumer,South,Chennai
+C0372,Customer 372,Corporate,West,Surat
+C0373,Customer 373,Consumer,South,Hyderabad
+C0374,Customer 374,Corporate,West,Pune
+C0375,Customer 375,Small Business,South,Coimbatore
+C0376,Customer 376,Consumer,East,Kolkata
+C0377,Customer 377,Small Business,South,Bengaluru
+C0378,Customer 378,Consumer,North,Delhi
+C0379,Customer 379,Corporate,South,Chennai
+C0380,Customer 380,Consumer,East,Guwahati
+C0381,Customer 381,Consumer,North,Jaipur
+C0382,Customer 382,Small Business,South,Chennai
+C0383,Customer 383,Corporate,East,Bhubaneswar
+C0384,Customer 384,Consumer,North,Lucknow
+C0385,Customer 385,Consumer,North,Jaipur
+C0386,Customer 386,Small Business,South,Chennai
+C0387,Customer 387,Small Business,North,Delhi
+C0388,Customer 388,Consumer,West,Mumbai
+C0389,Customer 389,Consumer,South,Coimbatore
+C0390,Customer 390,Consumer,East,Kolkata
+C0391,Customer 391,Consumer,West,Surat
+C0392,Customer 392,Consumer,North,Jaipur
+C0393,Customer 393,Small Business,East,Guwahati
+C0394,Customer 394,Consumer,North,Lucknow
+C0395,Customer 395,Consumer,East,Patna
+C0396,Customer 396,Corporate,South,Chennai
+C0397,Customer 397,Corporate,West,Ahmedabad
+C0398,Customer 398,Small Business,South,Hyderabad
+C0399,Customer 399,Corporate,North,Chandigarh
+C0400,Customer 400,Consumer,East,Kolkata
+C0401,Customer 401,Consumer,South,Hyderabad
+C0402,Customer 402,Corporate,South,Chennai
+C0403,Customer 403,Small Business,North,Lucknow
+C0404,Customer 404,Consumer,West,Pune
+C0405,Customer 405,Corporate,West,Mumbai
+C0406,Customer 406,Consumer,East,Bhubaneswar
+C0407,Customer 407,Corporate,South,Hyderabad
+C0408,Customer 408,Consumer,South,Hyderabad
+C0409,Customer 409,Corporate,East,Bhubaneswar
+C0410,Customer 410,Corporate,North,Chandigarh
+C0411,Customer 411,Small Business,South,Bengaluru
+C0412,Customer 412,Consumer,West,Pune
+C0413,Customer 413,Corporate,West,Ahmedabad
+C0414,Customer 414,Consumer,East,Patna
+C0415,Customer 415,Consumer,West,Ahmedabad
+C0416,Customer 416,Consumer,North,Jaipur
+C0417,Customer 417,Corporate,South,Chennai
+C0418,Customer 418,Consumer,West,Ahmedabad
+C0419,Customer 419,Consumer,South,Chennai
+C0420,Customer 420,Consumer,East,Guwahati
+C0421,Customer 421,Consumer,West,Surat
+C0422,Customer 422,Consumer,South,Coimbatore
+C0423,Customer 423,Small Business,West,Ahmedabad
+C0424,Customer 424,Corporate,North,Delhi
+C0425,Customer 425,Corporate,East,Patna
+C0426,Customer 426,Consumer,West,Pune
+C0427,Customer 427,Consumer,East,Bhubaneswar
+C0428,Customer 428,Consumer,South,Bengaluru
+C0429,Customer 429,Corporate,East,Bhubaneswar
+C0430,Customer 430,Small Business,East,Bhubaneswar
+C0431,Customer 431,Consumer,South,Bengaluru
+C0432,Customer 432,Consumer,West,Pune
+C0433,Customer 433,Small Business,South,Hyderabad
+C0434,Customer 434,Small Business,West,Surat
+C0435,Customer 435,Corporate,West,Mumbai
+C0436,Customer 436,Consumer,North,Chandigarh
+C0437,Customer 437,Corporate,South,Bengaluru
+C0438,Customer 438,Corporate,South,Coimbatore
+C0439,Customer 439,Consumer,North,Lucknow
+C0440,Customer 440,Consumer,East,Guwahati
+C0441,Customer 441,Consumer,South,Coimbatore
+C0442,Customer 442,Consumer,West,Surat
+C0443,Customer 443,Consumer,West,Mumbai
+C0444,Customer 444,Consumer,East,Bhubaneswar
+C0445,Customer 445,Consumer,South,Coimbatore
+C0446,Customer 446,Small Business,East,Patna
+C0447,Customer 447,Consumer,South,Bengaluru
+C0448,Customer 448,Small Business,South,Hyderabad
+C0449,Customer 449,Consumer,West,Ahmedabad
+C0450,Customer 450,Consumer,South,Hyderabad
+C0451,Customer 451,Consumer,West,Pune
+C0452,Customer 452,Small Business,West,Ahmedabad
+C0453,Customer 453,Consumer,East,Kolkata
+C0454,Customer 454,Small Business,West,Mumbai
+C0455,Customer 455,Consumer,South,Chennai
+C0456,Customer 456,Corporate,South,Coimbatore
+C0457,Customer 457,Corporate,North,Lucknow
+C0458,Customer 458,Consumer,West,Surat
+C0459,Customer 459,Corporate,South,Bengaluru
+C0460,Customer 460,Small Business,North,Chandigarh
+C0461,Customer 461,Small Business,South,Hyderabad
+C0462,Customer 462,Consumer,South,Chennai
+C0463,Customer 463,Consumer,South,Chennai
+C0464,Customer 464,Corporate,North,Delhi
+C0465,Customer 465,Corporate,South,Bengaluru
+C0466,Customer 466,Consumer,South,Hyderabad
+C0467,Customer 467,Small Business,East,Patna
+C0468,Customer 468,Consumer,West,Ahmedabad
+C0469,Customer 469,Corporate,North,Lucknow
+C0470,Customer 470,Consumer,West,Pune
+C0471,Customer 471,Consumer,West,Pune
+C0472,Customer 472,Consumer,South,Coimbatore
+C0473,Customer 473,Consumer,West,Surat
+C0474,Customer 474,Consumer,South,Chennai
+C0475,Customer 475,Consumer,West,Ahmedabad
+C0476,Customer 476,Corporate,South,Hyderabad
+C0477,Customer 477,Consumer,North,Delhi
+C0478,Customer 478,Small Business,East,Guwahati
+C0479,Customer 479,Consumer,South,Coimbatore
+C0480,Customer 480,Corporate,South,Bengaluru
+C0481,Customer 481,Corporate,West,Pune
+C0482,Customer 482,Consumer,West,Surat
+C0483,Customer 483,Corporate,South,Coimbatore
+C0484,Customer 484,Consumer,South,Coimbatore
+C0485,Customer 485,Small Business,West,Pune
+C0486,Customer 486,Consumer,North,Lucknow
+C0487,Customer 487,Consumer,North,Jaipur
+C0488,Customer 488,Consumer,West,Ahmedabad
+C0489,Customer 489,Consumer,South,Bengaluru
+C0490,Customer 490,Consumer,West,Surat
+C0491,Customer 491,Consumer,East,Guwahati
+C0492,Customer 492,Consumer,East,Bhubaneswar
+C0493,Customer 493,Corporate,South,Coimbatore
+C0494,Customer 494,Consumer,West,Mumbai
+C0495,Customer 495,Consumer,South,Chennai
+C0496,Customer 496,Consumer,South,Coimbatore
+C0497,Customer 497,Consumer,East,Bhubaneswar
+C0498,Customer 498,Consumer,South,Coimbatore
+C0499,Customer 499,Corporate,South,Coimbatore
+C0500,Customer 500,Small Business,East,Kolkata

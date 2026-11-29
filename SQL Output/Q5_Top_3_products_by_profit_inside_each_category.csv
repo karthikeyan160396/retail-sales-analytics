@@ -1,0 +1,16 @@
+category,product_name,profit,rnk
+Clothing,Jacket,794560.0,1
+Clothing,Sneakers,725040.0,2
+Clothing,Kurta,587835.0,3
+Electronics,Laptop,1854840.0,1
+Electronics,Smartwatch,1185480.0,2
+Electronics,Tablet,870450.0,3
+Furniture,Sofa,2147200.0,1
+Furniture,Desk,1800840.0,2
+Furniture,Bookshelf,1186705.0,3
+Grocery,Coffee 1kg,123728.0,1
+Grocery,Snacks Box,115890.0,2
+Grocery,Rice 25kg,108954.0,3
+Sports,Dumbbell Set,960300.0,1
+Sports,Cricket Bat,777210.0,2
+Sports,Badminton Racket,500110.0,3

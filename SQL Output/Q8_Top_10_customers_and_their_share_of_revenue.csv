@@ -1,0 +1,11 @@
+customer_id,segment,revenue,pct_of_total,cumulative_pct
+C0280,Consumer,2071988.0,2.36,2.36
+C0156,Small Business,1214200.0,1.38,3.74
+C0335,Corporate,1030893.0,1.17,4.91
+C0311,Corporate,948248.0,1.08,5.99
+C0201,Small Business,869228.0,0.99,6.98
+C0416,Consumer,721323.0,0.82,7.8
+C0360,Consumer,707578.0,0.81,8.61
+C0002,Consumer,672063.0,0.76,9.37
+C0283,Corporate,641880.0,0.73,10.1
+C0130,Small Business,637315.0,0.73,10.83
