@@ -30,7 +30,7 @@ Net revenue and profit exclude returned orders. Profit = net revenue minus produ
 | `Excel/` | `Sales_Analysis.xlsx` (about 18K formulas, KPI summary, 3 charts) and its build script |
 | `Python/` | `sales_analysis.py` (Pandas, NumPy, Matplotlib), `findings.md`, RFM segments |
 | `Power BI/` | Star-schema CSVs, DAX measures, Power Query steps, dashboard build guide |
-| `Screenshots/` | Analysis charts (add your Power BI dashboard screenshot here) |
+| `Screenshots/` | Analysis charts 
 | `Documentation/` | 10-slide case study as PDF and PowerPoint |
 | `Case Study.docx` | Written case study: problem, approach, findings, recommendations |
 
