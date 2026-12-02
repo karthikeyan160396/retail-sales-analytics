@@ -29,7 +29,7 @@ Net revenue and profit exclude returned orders. Profit = net revenue minus produ
 | `SQL Output/` | Result of every query (one CSV each) and `query_results.md` |
 | `Excel/` | `Sales_Analysis.xlsx` (about 18K formulas, KPI summary, 3 charts) and its build script |
 | `Python/` | `sales_analysis.py` (Pandas, NumPy, Matplotlib), `findings.md`, RFM segments |
-| `Power BI/` | Star-schema CSVs, DAX measures, Power Query steps, dashboard build guide |
+| `Power BI/` | Star-schema CSVs, DAX measures, Power Query steps|
 | `Screenshots/` | Analysis charts 
 | `Documentation/` | 10-slide case study as PDF and PowerPoint |
 | `Case Study.docx` | Written case study: problem, approach, findings, recommendations |
