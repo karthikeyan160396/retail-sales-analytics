@@ -1,4 +1,4 @@
-# Python project - findings (auto-generated)
+# Python project - findings
 
 **KPIs:** 6,000 orders | net revenue INR 87.9M | profit INR 18.7M | margin 21.3% | return rate 5.2%
 
