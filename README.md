@@ -2,7 +2,7 @@
 
 End-to-end analysis of one retail dataset using four tools. The question: **which products and discounts really make money?**
 
-> **Note:** The dataset is synthetic (6,000 orders, 500 customers, 25 products, Jan 2024 to Dec 2025), produced by a seeded script so every result is reproducible. It is not real company data.
+
 
 ## Key findings
 
