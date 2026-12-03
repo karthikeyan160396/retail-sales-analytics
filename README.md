@@ -39,12 +39,11 @@ Net revenue and profit exclude returned orders. Profit = net revenue minus produ
 - **SQL:** joins, CTEs, `LAG` for month-over-month growth, `RANK() OVER (PARTITION BY ...)`, running totals, conditional aggregation, `HAVING` with a subquery, `NOT EXISTS`.
 - **Excel:** `SUMIFS` and `COUNTIFS` summaries, calculated columns, KPI block and charts; totals reconcile with SQL.
 - **Python:** data validation, linear trend and seasonality index, naive Q1-2026 forecast, RFM customer segmentation, 7 charts.
-- **Power BI:** star schema, Power Query cleaning, DAX (margin, YoY, MoM, rolling average, ranking), three-page layout. The `.pbix` file is not included because it can only be created in Power BI Desktop.
-
+- **Power BI:** star schema, Power Query cleaning, DAX (margin, YoY, MoM, rolling average, ranking), three-page layout. 
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/retail-sales-analytics.git
+git clone https://github.com/retail-sales-analytics.git
 cd retail-sales-analytics
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -55,7 +54,7 @@ python Excel/build_excel.py            # build the Excel workbook (formulas calc
 python Python/sales_analysis.py        # run the analysis and save charts to Screenshots/
 ```
 
-For the dashboard, follow [`Power BI/README.md`](Power%20BI/README.md).
+
 
 ## Author
 
