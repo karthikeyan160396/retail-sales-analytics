@@ -1,6 +1,5 @@
 # Project 3 - Power BI: Retail Sales Performance Dashboard
 
-A .pbix file cannot be generated outside Power BI Desktop, so this folder is a complete build kit: the star-schema data, ready-to-paste DAX, Power Query steps and a page-by-page layout. Building takes about 60-90 minutes, and you will have a genuinely original dashboard you can explain.
 
 ## 1. Load and model (15 min)
 1. Power BI Desktop > Get Data > Text/CSV > load the four files in `model/` (see `power_query_steps.m` for cleaning).
@@ -11,7 +10,7 @@ A .pbix file cannot be generated outside Power BI Desktop, so this folder is a c
 3. Right-click `dim_date` > Mark as date table (column `date`). Hide the key columns in the fact table.
 4. Paste measures from `dax_measures.dax` into a new table called `_Measures` (Home > Enter Data, empty table). Add the `Discount Band` calculated column to `fact_sales`.
 
-**Check numbers (must match):** Net revenue 87,852,233 | Profit 18,687,050 | Margin 21.3% | Return rate 5.2% | Orders 6,000.
+**Reference totals:** Net revenue 87,852,233 | Profit 18,687,050 | Margin 21.3% | Return rate 5.2% | Orders 6,000.
 
 ## 2. Dashboard layout (3 pages, 16:9)
 **Page 1 - Executive Overview**
@@ -40,14 +39,14 @@ Design: navy `#1F3864` + blue `#2E75B6` + one red accent `#C0504D` for negatives
 ## 3. Publish
 Home > Publish to Power BI Service > pin visuals to a dashboard, then Share. (Matches the resume line about publishing to Power BI Service.)
 
-## 4. Insights to present (verified in the SQL and Python projects)
+## 4. Key Insights 
 1. Margin collapses with discount depth: 26.3% at no discount vs 1.4% at 25% off. Cap discounts at 15%.
 2. Q4 delivers about a third of annual revenue. Build stock and campaigns from September.
 3. East +19.6% YoY, North -6.1%. Reallocate marketing to East and investigate North.
 4. Clothing returns are 9% vs 3-5% elsewhere. Review sizing guides and quality control.
 5. Champions (RFM) are 138 of 500 customers but 53% of revenue. Protect them with loyalty offers.
 
-## 5. STAR summary (2-minute project talk)
+## 5.Project summary 
 - **Situation:** Leadership had sales data in separate tables and no single view of revenue, profit, returns or discount impact.
 - **Task:** Build an interactive dashboard to monitor KPIs and show what drives profit.
 - **Action:** Modeled a star schema (fact + 3 dimensions), cleaned data in Power Query, wrote DAX for margin, YoY, MoM, YTD and rolling averages, built 3 pages with drill-through and slicers.
